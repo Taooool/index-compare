@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T14:27:47.180332+00:00",
+  "generatedAt": "2026-12-12T12:24:28.694763+00:00",
   "status": "ok",
-  "commonLatestDate": "2026-12-10",
+  "commonLatestDate": "2026-12-11",
   "indices": [
     {
       "key": "a500",
@@ -9886,6 +9886,12 @@
           "close": 7046.56982421875,
           "change": -211.5,
           "changePct": -2.913998
+        },
+        {
+          "date": "2026-12-11",
+          "close": 7066.169921875,
+          "change": 19.600098,
+          "changePct": 0.278151
         }
       ]
     }
