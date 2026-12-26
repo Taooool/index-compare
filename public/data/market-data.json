@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T03:16:53.500857+00:00",
+  "generatedAt": "2026-12-26T03:13:39.022478+00:00",
   "status": "ok",
   "commonLatestDate": "2026-12-24",
   "indices": [
@@ -3292,6 +3292,12 @@
           "close": 4726.73,
           "change": 6.07,
           "changePct": 0.128584
+        },
+        {
+          "date": "2026-12-25",
+          "close": 4686.13,
+          "change": -40.6,
+          "changePct": -0.858945
         }
       ]
     },
